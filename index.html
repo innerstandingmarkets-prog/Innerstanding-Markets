@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Innerstanding Markets</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html { scroll-behavior: smooth; }
+    .card { border: 1px solid rgb(38,38,38); background: rgba(10,10,10,.6); border-radius: 1rem; }
+    .btn { border-radius: .75rem; padding: .75rem 1rem; font-weight: 600; }
+    .btn-amber { background: rgba(251,191,36,.9); color: #111827; }
+    .btn-amber:hover { background: rgb(251,191,36); }
+    .btn-outline { border: 1px solid rgb(82,82,82); }
+    .btn-outline:hover { border-color: rgb(163,163,163); }
+  </style>
+</head>
+<body class="min-h-screen w-full bg-neutral-950 text-neutral-100 antialiased">
+
+  <!-- === QUICK CONFIG (edit these with your real links) === -->
+  <script>
+    const CONFIG = {
+      pdfUrl: "https://example.com/trading-explained-sample.pdf",
+      courseCheckoutUrl: "https://example.com/checkout/course",
+      calendlyUrl: "https://calendly.com/your-handle/60min?hide_gdpr_banner=1"
+    };
+  </script>
+
+  <!-- NAVBAR -->
+  <header class="sticky top-0 z-50 backdrop-blur-md bg-neutral-950/70 border-b border-neutral-800">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a href="#home" class="flex items-center gap-2 group">
+        <div class="h-8 w-8 rounded-lg bg-gradient-to-br from-amber-400 to-yellow-600 shadow-lg shadow-yellow-600/20"></div>
+        <span class="font-semibold tracking-wide text-lg group-hover:text-amber-300 transition">Innerstanding Markets</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm text-neutral-300">
+        <a class="hover:text-white" href="#learn">Learn</a>
+        <a class="hover:text-white" href="#method">Method</a>
+        <a class="hover:text-white" href="#curriculum">Curriculum</a>
+        <a class="hover:text-white" href="#pricing">Pricing</a>
+        <a class="hover:text-white" href="#mentorship">Mentorship</a>
+      </nav>
+      <a href="#join" class="btn btn-amber shadow shadow-amber-400/30">Get Started</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section id="home" class="relative overflow-hidden">
+    <div class="absolute inset-0 opacity-20"
+      style="background:
+        radial-gradient(circle at 20% 10%, #fde68a, transparent 30%),
+        radial-gradient(circle at 80% 20%, #f59e0b, transparent 35%),
+        radial-gradient(circle at 50% 90%, #a855f7, transparent 30%);">
+    </div>
+    <div class="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 md:py-28">
+      <div class="max-w-3xl">
+        <h1 class="text-4xl md:text-6xl font-semibold leading-tight tracking-tight">
+          A calm, clear way to <span class="text-amber-300">read markets</span> & execute.
+        </h1>
+        <p class="mt-6 text-neutral-300 text-lg md:text-xl leading-relaxed">
+          Innerstanding Markets blends clean technicals (candles, structure, confluence) with disciplined mindset training. No hype. No noise.
+        </p>
+        <div class="mt-8 flex flex-col sm:flex-row gap-3">
+          <a href="#pricing" class="btn btn-amber shadow shadow-amber-400/30 text-center">See the Program</a>
+          <a href="#sample" class="btn btn-outline text-center">Preview a Sample</a>
+        </div>
+        <p class="mt-4 text-sm text-neutral-400">Built from <em>Trading Explained</em> and refined in live markets.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <section class="border-y border-neutral-800 bg-neutral-900/30">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-6 grid grid-cols-2 md:grid-cols-4 gap-6 text-xs text-neutral-400">
+      <div class="flex items-center gap-3">
+        <div class="h-7 w-7 rounded-md bg-gradient-to-br from-amber-300 to-yellow-600"></div>
+        <div><div class="text-neutral-200 font-medium">8+ yrs</div><div class="text-[12px]">Market experience</div></div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="h-7 w-7 rounded-md bg-gradient-to-br from-amber-300 to-yellow-600"></div>
+        <div><div class="text-neutral-200 font-medium">4 pillars</div><div class="text-[12px]">Price • Structure • Pattern • Mindset</div></div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="h-7 w-7 rounded-md bg-gradient-to-br from-amber-300 to-yellow-600"></div>
+        <div><div class="text-neutral-200 font-medium">Multi-style</div><div class="text-[12px]">Scalp • Day • Swing • Position</div></div>
+      </div>
+      <div class="flex items-center gap-3">
+        <div class="h-7 w-7 rounded-md bg-gradient-to-br from-amber-300 to-yellow-600"></div>
+        <div><div class="text-neutral-200 font-medium">Systematic</div><div class="text-[12px]">Checklists & reviews</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LEARN -->
+  <section id="learn" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl md:text-4xl font-semibold">What you'll learn</h2>
+      <p class="mt-4 text-neutral-300">Core principles from price action and market structure, applied step-by-step.</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="card p-6"><div class="h-10 w-10 rounded-lg bg-gradient-to-br from-amber-300 to-yellow-600 mb-4"></div><h3 class="font-medium text-lg">Price Action Mastery</h3><p class="mt-2 text-sm text-neutral-300">Read candles like hieroglyphs; compression → expansion; exhaustion → reversal.</p></div>
+      <div class="card p-6"><div class="h-10 w-10 rounded-lg bg-gradient-to-br from-amber-300 to-yellow-600 mb-4"></div><h3 class="font-medium text-lg">Market Structure</h3><p class="mt-2 text-sm text-neutral-300">Trend mapping, clean S/R, mini-zones; entries aligned to HTF bias.</p></div>
+      <div class="card p-6"><div class="h-10 w-10 rounded-lg bg-gradient-to-br from-amber-300 to-yellow-600 mb-4"></div><h3 class="font-medium text-lg">Pattern Literacy</h3><p class="mt-2 text-sm text-neutral-300">W-formations, H&S, Elliott 1–5 + ABC; use patterns to time entries.</p></div>
+      <div class="card p-6"><div class="h-10 w-10 rounded-lg bg-gradient-to-br from-amber-300 to-yellow-600 mb-4"></div><h3 class="font-medium text-lg">Spiritual Signal</h3><p class="mt-2 text-sm text-neutral-300">Rituals that regulate emotion so execution stays clean.</p></div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section id="method" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-neutral-800">
+    <div class="grid lg:grid-cols-2 gap-10 items-start">
+      <div>
+        <h2 class="text-3xl md:text-4xl font-semibold">The Innerstanding Method</h2>
+        <ol class="mt-6 space-y-6 text-neutral-300">
+          <li class="flex gap-4"><div class="h-8 w-8 grid place-items-center rounded-full bg-gradient-to-br from-amber-300 to-yellow-600 text-neutral-900 font-semibold">1</div><div><b>Top-down scan</b> (W → D → 4h → 15/5m). Trade with the dominant structure.</div></li>
+          <li class="flex gap-4"><div class="h-8 w-8 grid place-items-center rounded-full bg-gradient-to-br from-amber-300 to-yellow-600 text-neutral-900 font-semibold">2</div><div><b>Zone the chart.</b> Clean S/R + mini-zones; price comes to you.</div></li>
+          <li class="flex gap-4"><div class="h-8 w-8 grid place-items-center rounded-full bg-gradient-to-br from-amber-300 to-yellow-600 text-neutral-900 font-semibold">3</div><div><b>Confluence checklist.</b> Candle + structure + pattern + session context.</div></li>
+          <li class="flex gap-4"><div class="h-8 w-8 grid place-items-center rounded-full bg-gradient-to-br from-amber-300 to-yellow-600 text-neutral-900 font-semibold">4</div><div><b>Plan entries/exits.</b> Invalidation + partials set before entry.</div></li>
+          <li class="flex gap-4"><div class="h-8 w-8 grid place-items-center rounded-full bg-gradient-to-br from-amber-300 to-yellow-600 text-neutral-900 font-semibold">5</div><div><b>Review ritual.</b> 5-min audit: screenshot, tag setup, one tweak.</div></li>
+        </ol>
+        <div class="mt-8 p-4 rounded-xl border border-amber-500/30 bg-amber-500/10 text-amber-200">
+          Tip: Big candles often signal exhaustion; small clusters often precede expansion.
+        </div>
+      </div>
+      <div class="card p-6">
+        <h3 class="font-medium text-lg">Sample Play: Breakout → Retest</h3>
+        <ul class="mt-4 space-y-3 text-sm text-neutral-300 list-disc pl-6">
+          <li>HTF bullish; compression under resistance.</li>
+          <li>Impulsive break → wait; don’t chase the breakout candle.</li>
+          <li>Retest: look for wick rejections/small-body cluster at prior R→S.</li>
+          <li>Stop below invalidation mini-zone; scale partials at prior highs.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CURRICULUM (quick) -->
+  <section id="curriculum" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-neutral-800">
+    <div class="grid lg:grid-cols-2 gap-6">
+      <details class="card p-6 group open:border-neutral-600 transition">
+        <summary class="cursor-pointer flex items-center justify-between"><span class="font-medium">Module 1 — Candlesticks as Language</span><span class="text-neutral-400 group-open:rotate-180 transition">▾</span></summary>
+        <ul class="list-disc pl-6 space-y-2 text-neutral-300 text-sm mt-4">
+          <li>Anatomy, momentum vs. exhaustion</li><li>Doji/spinning tops in context</li><li>Compression → expansion patterns</li>
+        </ul>
+      </details>
+      <details class="card p-6 group open:border-neutral-600 transition">
+        <summary class="cursor-pointer flex items-center justify-between"><span class="font-medium">Module 2 — Structure & Zones</span><span class="text-neutral-400 group-open:rotate-180 transition">▾</span></summary>
+        <ul class="list-disc pl-6 space-y-2 text-neutral-300 text-sm mt-4">
+          <li>Trend mapping HTF→LTF, mini-zones</li><li>S/R vs. Supply/Demand</li><li>Breakout, retest, failed-break reads</li>
+        </ul>
+      </details>
+      <details class="card p-6 group open:border-neutral-600 transition">
+        <summary class="cursor-pointer flex items-center justify-between"><span class="font-medium">Module 3 — Patterns & Confluence</span><span class="text-neutral-400 group-open:rotate-180 transition">▾</span></summary>
+        <ul class="list-disc pl-6 space-y-2 text-neutral-300 text-sm mt-4">
+          <li>W, H&S, harmonic hints</li><li>Elliott 1–5 + ABC (entry timing)</li><li>Session/volatility/news as context</li>
+        </ul>
+      </details>
+      <details class="card p-6 group open:border-neutral-600 transition">
+        <summary class="cursor-pointer flex items-center justify-between"><span class="font-medium">Module 4 — Mindset & Execution</span><span class="text-neutral-400 group-open:rotate-180 transition">▾</span></summary>
+        <ul class="list-disc pl-6 space-y-2 text-neutral-300 text-sm mt-4">
+          <li>Energy management & rituals</li><li>Checklists + weekly audit</li><li>Scaling: partials, BE, let-it-run</li>
+        </ul>
+      </details>
+    </div>
+  </section>
+
+  <!-- SAMPLE / DOWNLOAD -->
+  <section id="sample" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-neutral-800">
+    <div class="card p-8 grid lg:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl font-semibold">Read a sample from <em>Trading Explained</em></h3>
+        <p class="mt-3 text-neutral-300">Preview pages on candles, structure, and the mindset drills that keep you consistent.</p>
+        <button class="btn btn-amber mt-6 shadow shadow-amber-400/30" onclick="openLink(CONFIG.pdfUrl)">Download sample PDF</button>
+        <p class="mt-3 text-xs text-neutral-500">Replace <code>CONFIG.pdfUrl</code> with your hosted PDF.</p>
+      </div>
+      <div class="h-full w-full rounded-xl border border-neutral-800 bg-neutral-950 p-4">
+        <div class="aspect-[3/2] w-full rounded-lg bg-gradient-to-br from-neutral-800 to-neutral-900 grid place-items-center text-neutral-400 text-sm">
+          Sample preview area
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section id="pricing" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-neutral-800">
+    <div class="max-w-2xl">
+      <h2 class="text-3xl md:text-4xl font-semibold">Choose your path</h2>
+      <p class="mt-3 text-neutral-300">Start free, go deep with the course, or apply for mentorship.</p>
+    </div>
+    <div class="mt-10 grid md:grid-cols-3 gap-6">
+      <div class="card p-6 flex flex-col">
+        <div class="flex items-baseline justify-between"><h3 class="font-medium text-lg">Newsletter</h3><span class="text-sm text-neutral-400">Free</span></div>
+        <p class="mt-2 text-sm text-neutral-300">Weekly notes + psychology prompts.</p>
+        <ul class="mt-4 space-y-2 text-sm text-neutral-300 list-disc pl-6"><li>Sunday Outlook</li><li>Key levels template</li><li>Mindset micro-drills</li></ul>
+        <a href="#join" class="btn btn-outline mt-6 text-center">Join free</a>
+      </div>
+      <div class="card p-6 flex flex-col" style="border-color: rgba(245,158,11,.5)">
+        <div class="flex items-baseline justify-between"><h3 class="font-medium text-lg">Course</h3><span class="text-sm text-amber-300">£297</span></div>
+        <p class="mt-2 text-sm text-neutral-300">End-to-end Innerstanding system.</p>
+        <ul class="mt-4 space-y-2 text-sm text-neutral-300 list-disc pl-6"><li>Candles + Structure masterclass</li><li>Entry/Exit Playbook</li><li>Case studies</li><li>Lifetime updates</li></ul>
+        <button class="btn btn-amber mt-6 shadow shadow-amber-400/30" onclick="openLink(CONFIG.courseCheckoutUrl)">Start learning</button>
+      </div>
+      <div class="card p-6 flex flex-col">
+        <div class="flex items-baseline justify-between"><h3 class="font-medium text-lg">Mentorship</h3><span class="text-sm text-neutral-400">Apply</span></div>
+        <p class="mt-2 text-sm text-neutral-300">Personal feedback + review.</p>
+        <ul class="mt-4 space-y-2 text-sm text-neutral-300 list-disc pl-6"><li>1:1 calls & async feedback</li><li>Weekly audits</li><li>System refinement</li></ul>
+        <a href="#mentorship" class="btn btn-outline mt-6 text-center">Apply now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section id="join" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20 border-t border-neutral-800">
+    <div class="card p-8 grid lg:grid-cols-2 gap-6 items-center">
+      <div>
+        <h3 class="text-2xl font-semibold">Join the weekly Outlook</h3>
+        <p class="mt-2 text-neutral-300">Sunday levels, narrative notes, and one mindset drill.</p>
+      </div>
+      <form onsubmit="subscribe(event)" class="w-full">
+        <div class="flex gap-2">
+          <input required type="email" id="newsletterEmail" placeholder="you@example.com" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60" />
+          <button type="submit" class="btn btn-amber">Subscribe</button>
+        </div>
+        <p class="mt-2 text-xs text-neutral-500">Wire to Mailchimp/Formspree later.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- MENTORSHIP (on-page form) -->
+  <section id="mentorship" class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-16">
+    <div class="max-w-3xl">
+      <h1 class="text-4xl font-semibold">Mentorship</h1>
+      <p class="mt-3 text-neutral-300">High-touch coaching focused on cleaner reads, calmer execution, and a repeatable review ritual.</p>
+    </div>
+
+    <div class="mt-8 grid lg:grid-cols-2 gap-8 items-start">
+      <form onsubmit="applyMentorship(event)" class="card p-6 space-y-4">
+        <h2 class="text-lg font-medium">Apply now</h2>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Full name</div><input id="m_name" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60" required></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Email</div><input id="m_email" type="email" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60" required></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Experience (years / style)</div><input id="m_exp" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60"></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Markets</div><input id="m_markets" value="Crypto, FX" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60"></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Account size / funding</div><input id="m_acct" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60"></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Goals (90 days)</div><textarea id="m_goals" rows="4" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60"></textarea></label>
+        <label class="block"><div class="text-sm text-neutral-300 mb-1">Availability (timezone, best slots)</div><textarea id="m_avail" rows="4" class="w-full rounded-xl border border-neutral-700 bg-neutral-950 px-4 py-3 text-sm outline-none focus:border-amber-400/60"></textarea></label>
+        <div class="flex gap-3">
+          <button type="submit" class="btn btn-amber">Submit</button>
+          <a href="#home" class="btn btn-outline">Back</a>
+        </div>
+        <p class="text-xs text-neutral-500">This demo shows your answers after submit. To collect them for real, wire this form to Formspree / Netlify Forms / your backend.</p>
+      </form>
+
+      <div class="card p-6">
+        <h2 class="text-lg font-medium">Book a call</h2>
+        <div id="scheduler" class="mt-4 aspect-[4/3] w-full overflow-hidden rounded-lg border border-neutral-800"></div>
+        <p class="mt-3 text-xs text-neutral-500">Paste your Calendly link in <code>CONFIG.calendlyUrl</code>.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="border-t border-neutral-800">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-neutral-400">
+      <p>© <span id="year"></span> Innerstanding Markets. All rights reserved.</p>
+      <div class="flex items-center gap-6">
+        <a href="#" class="hover:text-white">Terms</a>
+        <a href="#" class="hover:text-white">Privacy</a>
+        <a href="#mentorship" class="hover:text-white">Mentorship</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function openLink(url) {
+      if (!url || !/^https?:\/\//.test(url)) {
+        alert("Add your real link in the CONFIG at the top."); return;
+      }
+      window.location.href = url;
+    }
+
+    function subscribe(e) {
+      e.preventDefault();
+      const email = document.getElementById('newsletterEmail')?.value;
+      alert(`Thanks! We'll keep you posted at ${email || ''}.`);
+    }
+
+    function applyMentorship(e) {
+      e.preventDefault();
+      const data = {
+        name: document.getElementById('m_name').value.trim(),
+        email: document.getElementById('m_email').value.trim(),
+        experience: document.getElementById('m_exp').value.trim(),
+        markets: document.getElementById('m_markets').value.trim(),
+        account: document.getElementById('m_acct').value.trim(),
+        goals: document.getElementById('m_goals').value.trim(),
+        availability: document.getElementById('m_avail').value.trim(),
+      };
+      alert(
+        "Thanks — your mentorship request was received!\\n\\n" +
+        `Name: ${data.name}\\nEmail: ${data.email}\\nExperience: ${data.experience}\\n` +
+        `Markets: ${data.markets}\\nAccount size: ${data.account}\\nGoals: ${data.goals}\\nAvailability: ${data.availability}\\n\\n` +
+        "To start collecting submissions for real, connect this form to Formspree, Netlify Forms, or your backend."
+      );
+      e.target.reset();
+    }
+
+    (function () {
+      const el = document.getElementById('scheduler');
+      if (CONFIG.calendlyUrl && /^https?:\/\//.test(CONFIG.calendlyUrl)) {
+        const frame = document.createElement('iframe');
+        frame.title = "Mentorship Scheduler";
+        frame.src = CONFIG.calendlyUrl;
+        frame.style.width = "100%";
+        frame.style.height = "100%";
+        el.appendChild(frame);
+      } else {
+        el.innerHTML = '<div class="p-4 text-sm text-neutral-300">Add your Calendly link in CONFIG.calendlyUrl.</div>';
+      }
+    })();
+  </script>
+</body>
+</html>
